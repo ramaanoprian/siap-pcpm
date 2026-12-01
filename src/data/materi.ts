@@ -73,6 +73,14 @@ const MATERI_BI: Bab[] = [
         isi: [
           'PBI No. 6 Tahun 2026 tentang Pelindungan Konsumen Bank Indonesia berlaku sejak diundangkan 6 Juni 2026 dan mencabut PBI No. 3 Tahun 2023. Latar belakangnya ekonomi digital yang menambah risiko bagi konsumen, seperti ketimpangan informasi, praktik usaha yang tidak transparan, dan penyalahgunaan data.',
           'PBI ini memuat tujuh prinsip pelindungan konsumen: edukasi, transparansi, perlakuan adil, pelindungan aset dan data, penanganan pengaduan, kepatuhan, serta persaingan usaha yang sehat.',
+          'Pada 16 November 2026 OJK dan BI menandatangani petunjuk pelaksanaan bersama tentang Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuangan (LAPS SJK). Layanan LAPS SJK diperluas ke sengketa konsumen industri sistem pembayaran.',
+        ],
+      },
+      {
+        judul: 'Pertemuan Tahunan Bank Indonesia (PTBI) 2026',
+        isi: [
+          'PTBI 2026 digelar 27 November 2026 dengan tema "Sinergi Menuju Indonesia yang Lebih Kuat dan Berdaya Tahan". Arah kebijakan 2027: kebijakan moneter tetap diarahkan menjaga stabilitas, sedangkan kebijakan makroprudensial dan sistem pembayaran diarahkan mendorong pertumbuhan yang lebih tinggi dan inklusif. BI juga menajamkan pendalaman pasar uang dan pasar valas (PUVA).',
+          'Dalam layanan kebanksentralan kepada Pemerintah, obligasi SRBI-01/MK/2003 dinyatakan tuntas setelah pembayaran terakhir pada 24 Agustus 2026.',
         ],
       },
       {
@@ -91,6 +99,7 @@ const MATERI_BI: Bab[] = [
       'Prinsip tata kelola: IKKAT.',
       'Gubernur BI sejak 2 September 2026: Destry Damayanti (Keppres 92/P/2026).',
       'Pelindungan konsumen BI: PBI 6/2026, mencabut PBI 3/2023.',
+      'PTBI 2026 (27 November 2026): "Sinergi Menuju Indonesia yang Lebih Kuat dan Berdaya Tahan".',
     ],
     video: [yt('BI Menjawab: Kupas Tuntas Peran Bank Sentral di Indonesia', '_HSH5ilP97o', 'YouTube'), yt('Bank Indonesia: Independensi dan Kepercayaan', 'T3GCWczs42E', 'YouTube'), BI_CHANNEL],
     sumber: [
@@ -99,6 +108,9 @@ const MATERI_BI: Bab[] = [
       BI_GOVERNANCE,
       { nama: 'Bank Indonesia: Pelantikan Anggota Dewan Gubernur (2 September 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2817826.aspx' },
       { nama: 'Bank Indonesia: PBI No. 6 Tahun 2026 tentang Pelindungan Konsumen BI', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_062026.aspx' },
+      { nama: 'Bank Indonesia: Pertemuan Tahunan Bank Indonesia 2026', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825726.aspx' },
+      { nama: 'Bank Indonesia: BI dan Pemerintah Perkuat Kerja Sama (14 November 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825026.aspx' },
+      { nama: 'OJK: OJK dan BI Perkuat Layanan Penyelesaian Sengketa Konsumen', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BI-Perkuat-Layanan-Penyelesaian-Sengketa-Konsumen-Sektor-Keuangan.aspx' },
     ],
   },
   {
@@ -167,6 +179,7 @@ const MATERI_BI: Bab[] = [
           'PBI No. 5 Tahun 2026 (berlaku 1 Juni 2026) adalah perubahan kedua atas PBI No. 7 Tahun 2023 tentang Devisa Hasil Ekspor dan Devisa Pembayaran Impor, menyesuaikan penataan ulang ekosistem DHE sumber daya alam oleh Pemerintah.',
           'Pemasukan dan penempatan DHE SDA kini hanya boleh dilakukan di Bank BUMN.',
           'Instrumen penempatan DHE SDA ditambah dengan SUN dan SBSN dalam valuta asing.',
+          'PBI No. 8 Tahun 2026 (berlaku 30 September 2026) adalah perubahan ketiga atas PBI No. 7 Tahun 2023, menyesuaikan PP No. 21 Tahun 2026 yang mengubah PP No. 36 Tahun 2023 tentang DHE SDA. BI dapat mempertimbangkan hasil koordinasi dengan kementerian/lembaga dalam menetapkan bank pelaksana, dan dasar pengawasan BI atas eksportir SDA kriteria tertentu diperkuat.',
         ],
       },
     ],
@@ -185,6 +198,7 @@ const MATERI_BI: Bab[] = [
       { nama: 'Bank Indonesia: Target Inflasi', url: 'https://www.bi.go.id/id/statistik/indikator/target-inflasi.aspx' },
       { nama: 'JDIH Kemenkeu: PMK No. 31 Tahun 2024 tentang Sasaran Inflasi 2025–2027', url: 'https://jdih.kemenkeu.go.id/dok/pmk-31-tahun-2024/summary' },
       { nama: 'Bank Indonesia: PBI No. 5 Tahun 2026 tentang Devisa Hasil Ekspor dan Devisa Pembayaran Impor', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_052026.aspx' },
+      { nama: 'Bank Indonesia: PBI No. 8 Tahun 2026 (perubahan ketiga PBI DHE DPI)', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_082026.aspx' },
       {
         nama: 'BI Institute: Mekanisme Transmisi Kebijakan Moneter di Indonesia',
         url: 'https://www.bi.go.id/id/bi-institute/policy-mix/core/Documents/Mekanisme_transmisi_kebijakan_moneter_di_Indonesia.pdf',
@@ -226,7 +240,7 @@ const MATERI_BI: Bab[] = [
         judul: 'Instrumen makroprudensial BI',
         poin: [
           'KLM (Kebijakan Insentif Likuiditas Makroprudensial): insentif likuiditas agar bank menyalurkan kredit ke sektor prioritas.',
-          'RPIM (Rasio Pembiayaan Inklusif Makroprudensial): mendorong pembiayaan ke UMKM, korporasi UMKM, dan perorangan berpenghasilan rendah.',
+          'RPIM (Rasio Pembiayaan Inklusif Makroprudensial): mendorong pembiayaan ke UMKM, korporasi UMKM, dan perorangan berpenghasilan rendah. PBI No. 7 Tahun 2026 (perubahan kedua PBI 23/13/PBI/2021, berlaku 1 Oktober 2026) memperluas cakupan pemenuhannya, antara lain lewat rantai pasok badan usaha non-UMKM dan penyaluran melalui bank lain.',
           'LTV/FTV dan uang muka: rasio nilai kredit terhadap nilai agunan properti, termasuk ketentuan uang muka kendaraan.',
           'CCyB (Countercyclical Capital Buffer): tambahan modal sebagai penyangga kerugian bila kredit tumbuh berlebihan.',
           'RIM/RIM Syariah (Rasio Intermediasi Makroprudensial): menjaga fungsi intermediasi bank sesuai kapasitas dan target pertumbuhan ekonomi.',
@@ -247,6 +261,7 @@ const MATERI_BI: Bab[] = [
     sumber: [
       { nama: 'Bank Indonesia: Ikhtisar Stabilitas Sistem Keuangan', url: 'https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/ikhtisar/default.aspx' },
       { nama: 'Bank Indonesia: Instrumen Kebijakan Makroprudensial', url: 'https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/instrumen-makroprudensial/default.aspx' },
+      { nama: 'Bank Indonesia: PBI No. 7 Tahun 2026 tentang RPIM', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_072026.aspx' },
       { nama: 'Bank Indonesia: Koordinasi BI dengan Lembaga/Otoritas Lain', url: 'https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/koordinasi-bi-lainnya/default.aspx' },
     ],
   },
@@ -308,6 +323,14 @@ const MATERI_BI: Bab[] = [
           'Hasil penilaian dipakai untuk mengklasifikasikan Penyelenggara Jasa Sistem Pembayaran (PJSP) menjadi PSP Utama atau selain Utama. Aktivitas Penyedia Jasa Pembayaran (PJP) dikelompokkan dalam tiga paket (bundling); paket tertinggi 1A khusus PSP Utama.',
         ],
       },
+      {
+        judul: 'Pengaturan Data Sistem Pembayaran (PBI Data SP)',
+        poin: [
+          'PBI No. 10 Tahun 2026 tentang Pengaturan Data Sistem Pembayaran berlaku 29 Oktober 2026, sebagai bagian dari inisiatif Infrastruktur dalam BSPI.',
+          'Berlaku bagi BI, Penyelenggara Jasa Sistem Pembayaran, Pihak Terhubung, dan pihak lain seperti kementerian, lembaga, atau otoritas terkait.',
+          'Ruang lingkupnya: elemen Data SP, tata kelola pemrosesan, pertukaran Data SP, dan Infrastruktur Data SP. PSP juga wajib punya kebijakan dan manajemen risiko fraud.',
+        ],
+      },
     ],
     ingat: [
       'RTGS = nilai besar, real time, gross. SKNBI = ritel, kliring.',
@@ -316,6 +339,7 @@ const MATERI_BI: Bab[] = [
       'BSPI 2030: Infrastruktur, Industri, Inovasi, Internasional, Rupiah Digital.',
       'QRIS antarnegara: Thailand, Malaysia, Singapura, Jepang, Korea Selatan (2026).',
       'PBI PISP (PBI 10/2025): kerangka TIKMI, berlaku 31 Maret 2026.',
+      'PBI Data SP (PBI 10/2026): berlaku 29 Oktober 2026. Jangan tertukar dengan PBI 10/2025.',
     ],
     video: [yt('[Bank Indonesia 101] QRIS: Satu QR, Semua Bisa Bayar', '-DshsgueEU0', 'Bank Indonesia 101'), yt('Bank Indonesia 101: Uang Elektronik', 'aLVZEmvxfk8', 'Bank Indonesia 101'), yt('[Bank Indonesia 101] Alat Pembayaran Menggunakan Kartu (APMK)', '2SI3lKCGVbc', 'Bank Indonesia 101'), cariYt('BI-FAST Bank Indonesia')],
     sumber: [
@@ -324,6 +348,7 @@ const MATERI_BI: Bab[] = [
       { nama: 'Bank Indonesia: QRIS', url: 'https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx' },
       { nama: 'Bank Indonesia: Blueprint Sistem Pembayaran Indonesia 2030', url: 'https://www.bi.go.id/id/publikasi/kajian/Pages/Blueprint-Sistem-Pembayaran-Indonesia-2030.aspx' },
       { nama: 'Bank Indonesia: PBI No. 10 Tahun 2025 tentang Pengaturan Industri Sistem Pembayaran', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_102025.aspx' },
+      { nama: 'Bank Indonesia: PBI No. 10 Tahun 2026 tentang Pengaturan Data Sistem Pembayaran', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_102026.aspx' },
       { nama: 'Bank Indonesia: BI Perkuat Struktur Industri Sistem Pembayaran (22 Januari 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_281626.aspx' },
       { nama: 'Bank Indonesia: Indonesia dan Korea Selatan Resmi Terhubung QR (1 April 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_286826.aspx' },
     ],
@@ -402,6 +427,7 @@ const MATERI_BI: Bab[] = [
           'Cakupan pengawasannya kini meliputi perbankan; pasar modal, derivatif keuangan, dan bursa karbon; perasuransian, penjaminan, dan dana pensiun; lembaga pembiayaan dan keuangan mikro; serta inovasi teknologi sektor keuangan dan aset kripto.',
           'POJK No. 6 Tahun 2026 (24 Juni 2026) mengatur perilaku penyampai informasi sektor jasa keuangan atau financial influencer. Kegiatannya dibagi tiga: edukasi keuangan, pemasaran (wajib bekerja sama dengan pelaku usaha jasa keuangan), dan rekomendasi produk (bisa memerlukan izin, misalnya izin penasihat investasi).',
           'Roadmap Pengembangan dan Penguatan Kegiatan Usaha dan Ekosistem Bulion 2026–2031 diluncurkan OJK pada 6 Maret 2026, berdasarkan UU P2SK dan POJK No. 17 Tahun 2024 tentang Penyelenggaraan Kegiatan Usaha Bulion.',
+          'POJK No. 18 Tahun 2026 tentang perhitungan solvabilitas perusahaan asuransi dan reasuransi (diumumkan 21 November 2026) membuat kerangka solvabilitas lebih sensitif risiko dan selaras dengan PSAK 117. Penerapannya mulai laporan keuangan triwulan I 2027.',
         ],
       },
       {
@@ -442,6 +468,7 @@ const MATERI_BI: Bab[] = [
       { nama: 'LPS: Penjaminan Polis Asuransi', url: 'https://lps.go.id/fungsi-utama/penjaminan-polis-asuransi/' },
       { nama: 'OJK: POJK No. 6 Tahun 2026 tentang Financial Influencer', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-6-Tahun-2026-Perilaku-Penyampai-Informasi-Sektor-Jasa-Keuangan-Financial-Influencer.aspx' },
       { nama: 'OJK: Roadmap Bulion 2026–2031', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Luncurkan-Roadmap-Bulion-2026-2031.aspx' },
+      { nama: 'OJK: POJK No. 18 Tahun 2026 (solvabilitas asuransi)', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-POJK-18-Tahun-2026.aspx' },
       {
         nama: 'Kemenkeu (BKF): Sosialisasi UU PPKSK',
         url: 'https://fiskal.kemenkeu.go.id/baca/2016/06/21/08174576543668-sosialisasi-undang-undang-pencegahan-dan-penanganan-krisis-sistem-keuangan',

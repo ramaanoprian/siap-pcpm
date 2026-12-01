@@ -661,4 +661,41 @@ export const SOAL_LANJUTAN: Soal[] = [
     opsi: ['Giving a wrong impression', 'Very popular', 'Hard to read', 'Officially approved', 'Free of charge'], kunci: 0,
     bahas: '"Misleading" berarti menyesatkan, yaitu memberi kesan yang keliru.',
   },
+  // ---------------- Pembaruan Desember 2026 ----------------
+  {
+    id: 'pd-v18', modul: 'potensi-dasar', topik: 'Verbal',
+    teks: 'Sinonim dari TUNTAS adalah ...',
+    opsi: ['Tertunda', 'Selesai', 'Sebagian', 'Mendesak', 'Rumit'], kunci: 1,
+    bahas: 'Tuntas berarti selesai sepenuhnya.',
+  },
+  {
+    id: 'pd-v19', modul: 'potensi-dasar', topik: 'Verbal',
+    teks: 'Penulisan yang sesuai kaidah bahasa Indonesia adalah ...',
+    opsi: ['Di kelola', 'Diselesaikan', 'Di laksanakan', 'Ke luarkan', 'Di sepakati'], kunci: 1,
+    bahas: 'Awalan di- pada kata kerja pasif ditulis serangkai: diselesaikan, dikelola, dilaksanakan, disepakati. "Keluarkan" juga ditulis serangkai.',
+  },
+  {
+    id: 'pd-l18', modul: 'potensi-dasar', topik: 'Logika',
+    teks: 'Semua peraturan BI yang berlaku wajib dipatuhi PSP. Sebagian peraturan BI mengatur data sistem pembayaran. Kesimpulan yang tepat adalah ...',
+    opsi: [
+      'Semua peraturan yang wajib dipatuhi PSP mengatur data',
+      'Sebagian peraturan yang wajib dipatuhi PSP mengatur data sistem pembayaran',
+      'Tidak ada peraturan BI yang mengatur data',
+      'Semua peraturan data dibuat OJK',
+      'Tidak dapat disimpulkan',
+    ], kunci: 1,
+    bahas: 'Sebagian peraturan BI mengatur data, dan semua peraturan BI wajib dipatuhi PSP. Jadi sebagian peraturan yang wajib dipatuhi PSP mengatur data sistem pembayaran.',
+  },
+  {
+    id: 'en-v23', modul: 'english', topik: 'Vocabulary',
+    teks: 'The government has fully settled its obligation to the central bank. "Settled" is closest in meaning to ...',
+    opsi: ['Postponed', 'Paid off', 'Increased', 'Disputed', 'Ignored'], kunci: 1,
+    bahas: '"Settled" dalam konteks utang berarti sudah dilunasi, yaitu "paid off".',
+  },
+  {
+    id: 'en-g24', modul: 'english', topik: 'Grammar',
+    teks: 'The new regulation ... into effect on 29 October 2026.',
+    opsi: ['come', 'came', 'coming', 'has come to', 'comes to'], kunci: 1,
+    bahas: 'Kejadian di waktu lampau yang spesifik memakai simple past: "came into effect".',
+  },
 ];
