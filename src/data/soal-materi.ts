@@ -14,8 +14,8 @@ export const SOAL_MATERI: Soal[] = [
   {
     id: 'bi-m02', modul: 'kebanksentralan', topik: 'Kelembagaan',
     teks: 'Perubahan terakhir atas UU No. 23 Tahun 1999 tentang Bank Indonesia dilakukan melalui ...',
-    opsi: ['UU No. 3 Tahun 2004', 'UU No. 6 Tahun 2009', 'Perppu No. 1 Tahun 2020', 'UU No. 4 Tahun 2023 (P2SK)', 'UU No. 9 Tahun 2016 (PPKSK)'], kunci: 3,
-    bahas: 'Urutan perubahan: UU 3/2004, UU 6/2009 (penetapan Perppu 2/2008), Perppu 1/2020, lalu UU 4/2023 tentang Pengembangan dan Penguatan Sektor Keuangan.',
+    opsi: ['UU No. 3 Tahun 2004', 'UU No. 6 Tahun 2009', 'Perppu No. 1 Tahun 2020', 'UU No. 4 Tahun 2023 (P2SK)', 'UU No. 4 Tahun 2026 (perubahan UU P2SK)'], kunci: 4,
+    bahas: 'Urutan perubahan: UU 3/2004, UU 6/2009 (penetapan Perppu 2/2008), Perppu 1/2020, UU 4/2023 (P2SK), lalu UU 4/2026 yang mengubah UU P2SK dan berlaku 17 Juni 2026.',
   },
   {
     id: 'bi-m03', modul: 'kebanksentralan', topik: 'Kelembagaan',
@@ -454,5 +454,102 @@ export const SOAL_MATERI: Soal[] = [
     teks: 'Menurut PBI No. 3 Tahun 2026, uang Rupiah yang dicabut dan ditarik dari peredaran tetap dapat ditukarkan dalam jangka waktu ...',
     opsi: ['1 tahun', '2 tahun', '5 tahun', '10 tahun', 'Tanpa batas waktu'], kunci: 3,
     bahas: 'PBI 3/2026 mengatur penggantian uang yang dicabut dalam 10 tahun dengan nilai nominal yang sama.',
+  },
+  // ---------------- Pembaruan Januari 2027 ----------------
+  {
+    id: 'bi-m64', modul: 'kebanksentralan', topik: 'Kelembagaan',
+    teks: 'Undang-undang yang mengubah UU P2SK dan berlaku sejak 17 Juni 2026 adalah ...',
+    opsi: ['UU No. 4 Tahun 2026', 'UU No. 1 Tahun 2026', 'UU No. 9 Tahun 2026', 'UU No. 4 Tahun 2024', 'UU No. 7 Tahun 2026'], kunci: 0,
+    bahas: 'UU No. 4 Tahun 2026 tentang Perubahan atas UU No. 4 Tahun 2023 (P2SK) ditetapkan dan berlaku 17 Juni 2026.',
+  },
+  {
+    id: 'bi-m65', modul: 'kebanksentralan', topik: 'Kelembagaan',
+    teks: 'Menurut Pasal 7 ayat (2) UU BI setelah diubah UU No. 4 Tahun 2026, kebijakan dan bauran kebijakan BI diarahkan menciptakan lingkungan ekonomi yang kondusif bagi ...',
+    opsi: [
+      'Penerimaan pajak negara',
+      'Pertumbuhan sektor riil dan penciptaan lapangan kerja',
+      'Keuntungan perbankan',
+      'Peningkatan cadangan devisa semata',
+      'Penurunan harga komoditas global',
+    ], kunci: 1,
+    bahas: 'UU 4/2026 menambahkan Pasal 7 ayat (2): BI melaksanakan kebijakan dan bauran kebijakan yang kondusif bagi pertumbuhan sektor riil dan penciptaan lapangan kerja.',
+  },
+  {
+    id: 'bi-m66', modul: 'kebanksentralan', topik: 'Kelembagaan',
+    teks: 'Setelah perubahan Pasal 48 UU BI oleh UU No. 4 Tahun 2026, pemberhentian anggota Dewan Gubernur dalam masa jabatannya ditetapkan dengan ...',
+    opsi: ['Keputusan DPR', 'Keputusan Presiden', 'Peraturan Bank Indonesia', 'Keputusan Menteri Keuangan', 'Putusan Mahkamah Konstitusi'], kunci: 1,
+    bahas: 'Anggota Dewan Gubernur hanya dapat diberhentikan karena alasan yang disebut limitatif dalam Pasal 48, dan pemberhentiannya ditetapkan dengan Keputusan Presiden.',
+  },
+  {
+    id: 'bi-m67', modul: 'kebanksentralan', topik: 'Kelembagaan',
+    teks: 'Kepanjangan PEKKI pada laporan yang diluncurkan BI 7 Desember 2026 adalah ...',
+    opsi: [
+      'Perkembangan Ekonomi Keuangan dan Kerja Sama Internasional',
+      'Pengelolaan Ekonomi, Keuangan, dan Kebijakan Internasional',
+      'Perkembangan Ekspor dan Kredit Korporasi Indonesia',
+      'Penguatan Ekonomi Kawasan dan Kerja sama Investasi',
+      'Perencanaan Ekonomi Keuangan Kawasan Indonesia',
+    ], kunci: 0,
+    bahas: 'PEKKI = Perkembangan Ekonomi Keuangan dan Kerja Sama Internasional. Laporan 2026 bertema "Mewaspadai Risiko Global, Memperkuat Resiliensi Nasional".',
+  },
+  {
+    id: 'bi-m68', modul: 'kebanksentralan', topik: 'Moneter',
+    teks: 'Menurut Laporan PEKKI 2026, Local Currency Transaction (LCT) Indonesia mencakup berapa negara mitra?',
+    opsi: ['Empat', 'Lima', 'Enam', 'Tujuh', 'Sepuluh'], kunci: 3,
+    bahas: 'LCT mencakup tujuh negara mitra: Malaysia, Thailand, Jepang, Tiongkok, Korea Selatan, Uni Emirat Arab, dan Singapura.',
+  },
+  {
+    id: 'bi-m69', modul: 'kebanksentralan', topik: 'Moneter',
+    teks: 'Berdasarkan PADG No. 11 Tahun 2026, pembelian valas secara tunai terhadap rupiah yang melebihi USD25.000 per bulan wajib ...',
+    opsi: ['Dilaporkan ke OJK', 'Memiliki underlying transaksi', 'Dilakukan melalui BI langsung', 'Dikenai pajak tambahan', 'Dilarang sepenuhnya'], kunci: 1,
+    bahas: 'PADG 11/2026 menetapkan threshold USD25.000 atau ekuivalennya per bulan. Pembelian di atas threshold wajib memiliki underlying transaksi.',
+  },
+  {
+    id: 'bi-m70', modul: 'kebanksentralan', topik: 'Moneter',
+    teks: 'PADG No. 11 Tahun 2026 merupakan perubahan atas ketentuan tentang ...',
+    opsi: ['Devisa Hasil Ekspor', 'Transaksi Pasar Valuta Asing', 'Operasi Moneter Syariah', 'Giro Wajib Minimum', 'Uang Elektronik'], kunci: 1,
+    bahas: 'PADG 11/2026 adalah perubahan kedua atas PADG 11/2024 tentang Transaksi Pasar Valuta Asing, berlaku 2 Juni 2026.',
+  },
+  {
+    id: 'bi-m71', modul: 'kebanksentralan', topik: 'Makroprudensial & SSK',
+    teks: 'Menurut UU No. 4 Tahun 2026, DPR dapat mengevaluasi kinerja lembaga-lembaga berikut berdasarkan laporan kinerja kelembagaan, yaitu ...',
+    opsi: ['BI, OJK, dan LPS', 'BI dan BPK saja', 'OJK dan Kemenkeu', 'LPS dan BPS', 'KSSK dan BPKP'], kunci: 0,
+    bahas: 'Pasal 9A baru memungkinkan DPR mengevaluasi kinerja BI, OJK, dan LPS, dengan rekomendasi yang bersifat mengikat.',
+  },
+  {
+    id: 'bi-m72', modul: 'kebanksentralan', topik: 'Makroprudensial & SSK',
+    teks: 'UU No. 4 Tahun 2026 menegaskan kedudukan LPS sebagai lembaga negara yang independen, transparan, dan akuntabel yang bertanggung jawab kepada ...',
+    opsi: ['Menteri Keuangan', 'Gubernur BI', 'Presiden', 'Ketua OJK', 'KSSK'], kunci: 2,
+    bahas: 'UU 4/2026 mengubah UU LPS: LPS adalah lembaga negara independen, transparan, dan akuntabel yang bertanggung jawab kepada Presiden.',
+  },
+  {
+    id: 'bi-m73', modul: 'kebanksentralan', topik: 'Makroprudensial & SSK',
+    teks: 'POJK No. 20 Tahun 2026 mengatur pengawasan dan penetapan status pengawasan bagi industri ...',
+    opsi: ['Perbankan', 'Pasar modal', 'PVML', 'Asuransi', 'Aset kripto'], kunci: 2,
+    bahas: 'POJK 20/2026 mengubah POJK 49/2024 tentang pengawasan PVML: Lembaga Pembiayaan, Perusahaan Modal Ventura, Lembaga Keuangan Mikro, dan Lembaga Jasa Keuangan Lainnya.',
+  },
+  {
+    id: 'bi-m74', modul: 'kebanksentralan', topik: 'Makroprudensial & SSK',
+    teks: 'POJK No. 28 Tahun 2026 mengubah POJK No. 51/POJK.03/2017 yang mengatur tentang ...',
+    opsi: ['Penerapan Keuangan Berkelanjutan', 'Tata Kelola Bank Umum', 'Layanan Pinjam Meminjam Berbasis Teknologi', 'Kesehatan Bank', 'Perlindungan Konsumen'], kunci: 0,
+    bahas: 'POJK 28/2026 memperbarui aturan keuangan berkelanjutan, antara lain menambah metrik emisi gas rumah kaca dan menyelaraskan pelaporan dengan IFRS S1 dan S2.',
+  },
+  {
+    id: 'bi-m75', modul: 'kebanksentralan', topik: 'Sistem Pembayaran',
+    teks: 'Menurut Laporan PEKKI 2026, QRIS antarnegara diluncurkan pada 2026 di dua negara berikut, yaitu ...',
+    opsi: ['Jepang dan Thailand', 'Korea Selatan dan Tiongkok', 'Malaysia dan Singapura', 'India dan UEA', 'Australia dan Filipina'], kunci: 1,
+    bahas: 'Pada 2026 QRIS antarnegara diluncurkan di Korea Selatan dan Tiongkok, menambah Thailand, Malaysia, Singapura, dan Jepang.',
+  },
+  {
+    id: 'bi-m76', modul: 'kebanksentralan', topik: 'Rupiah',
+    teks: 'Pasal 57A baru dalam UU BI hasil perubahan UU No. 4 Tahun 2026 mengatur bahwa BI menjalankan program ...',
+    opsi: [
+      'Pencetakan uang di luar negeri',
+      'Edukasi serta pemberdayaan masyarakat dan lingkungan secara inklusif',
+      'Pengawasan koperasi',
+      'Penerbitan obligasi daerah',
+      'Penyaluran bantuan sosial',
+    ], kunci: 1,
+    bahas: 'Pasal 57A memberi dasar bagi BI menjalankan program edukasi serta pemberdayaan masyarakat dan lingkungan secara inklusif.',
   },
 ];

@@ -698,4 +698,41 @@ export const SOAL_LANJUTAN: Soal[] = [
     opsi: ['come', 'came', 'coming', 'has come to', 'comes to'], kunci: 1,
     bahas: 'Kejadian di waktu lampau yang spesifik memakai simple past: "came into effect".',
   },
+  // ---------------- Pembaruan Januari 2027 ----------------
+  {
+    id: 'pd-v20', modul: 'potensi-dasar', topik: 'Verbal',
+    teks: 'Antonim dari LIMITATIF adalah ...',
+    opsi: ['Terbatas', 'Enumeratif', 'Terbuka', 'Tertutup', 'Definitif'], kunci: 2,
+    bahas: 'Limitatif berarti terbatas pada yang disebut saja. Lawannya terbuka (tidak dibatasi).',
+  },
+  {
+    id: 'pd-v21', modul: 'potensi-dasar', topik: 'Verbal',
+    teks: 'UNDANG-UNDANG : PERATURAN PEMERINTAH = ... : ...',
+    opsi: ['PBI : PADG', 'Bank : nasabah', 'Rupiah : dolar', 'Inflasi : deflasi', 'Kredit : debit'], kunci: 0,
+    bahas: 'Peraturan Pemerintah melaksanakan undang-undang; PADG melaksanakan PBI. Hubungannya aturan induk dan aturan pelaksana.',
+  },
+  {
+    id: 'pd-l19', modul: 'potensi-dasar', topik: 'Logika',
+    teks: 'Anggota Dewan Gubernur hanya dapat diberhentikan bila mengundurkan diri, terbukti melakukan tindak pidana kejahatan, pailit, atau berhalangan tetap. Pak Z tidak mengundurkan diri, tidak terbukti melakukan kejahatan, dan tidak pailit. Kesimpulan yang tepat adalah ...',
+    opsi: [
+      'Pak Z pasti diberhentikan',
+      'Pak Z hanya dapat diberhentikan bila berhalangan tetap',
+      'Pak Z tidak mungkin berhalangan tetap',
+      'Pak Z dapat diberhentikan kapan saja',
+      'Tidak ada kesimpulan',
+    ], kunci: 1,
+    bahas: 'Dari empat alasan, tiga sudah tidak terpenuhi, sehingga satu-satunya alasan yang tersisa adalah berhalangan tetap.',
+  },
+  {
+    id: 'en-v24', modul: 'english', topik: 'Vocabulary',
+    teks: 'The parliament\'s recommendations are binding. "Binding" means ...',
+    opsi: ['Optional', 'Must be followed', 'Confidential', 'Temporary', 'Informal'], kunci: 1,
+    bahas: '"Binding" berarti mengikat, yaitu wajib diikuti.',
+  },
+  {
+    id: 'en-g25', modul: 'english', topik: 'Grammar',
+    teks: 'The law ... by parliament on 4 June 2026 and took effect on 17 June 2026.',
+    opsi: ['approved', 'was approved', 'is approving', 'has approve', 'approving'], kunci: 1,
+    bahas: 'Subjek "the law" menerima tindakan, jadi pakai passive voice bentuk lampau: "was approved".',
+  },
 ];

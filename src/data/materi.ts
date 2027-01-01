@@ -37,7 +37,7 @@ const MATERI_BI: Bab[] = [
         judul: 'Status dan dasar hukum',
         isi: [
           'Bank Indonesia adalah bank sentral Republik Indonesia. UU No. 23 Tahun 1999 Pasal 4 menyebut BI sebagai lembaga negara yang independen, bebas dari campur tangan Pemerintah dan pihak lain. Pasal 9 melarang pihak lain mencampuri pelaksanaan tugas BI.',
-          'UU No. 23 Tahun 1999 ditetapkan 17 Mei 1999 dan mencabut UU No. 13 Tahun 1968 tentang Bank Sentral. Undang-undang ini sudah beberapa kali diubah: UU No. 3 Tahun 2004, UU No. 6 Tahun 2009 (penetapan Perppu No. 2 Tahun 2008), Perppu No. 1 Tahun 2020, dan terakhir UU No. 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UU P2SK).',
+          'UU No. 23 Tahun 1999 ditetapkan 17 Mei 1999 dan mencabut UU No. 13 Tahun 1968 tentang Bank Sentral. Undang-undang ini sudah beberapa kali diubah: UU No. 3 Tahun 2004, UU No. 6 Tahun 2009 (penetapan Perppu No. 2 Tahun 2008), Perppu No. 1 Tahun 2020, UU No. 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UU P2SK), dan terakhir UU No. 4 Tahun 2026 tentang Perubahan atas UU P2SK (berlaku 17 Juni 2026).',
         ],
       },
       {
@@ -45,6 +45,7 @@ const MATERI_BI: Bab[] = [
         isi: [
           'Rumusan awal di Pasal 7 UU 23/1999: "mencapai dan memelihara kestabilan nilai rupiah".',
           'Setelah UU P2SK (UU 4/2023), tujuan BI diperluas menjadi: mencapai stabilitas nilai rupiah, memelihara stabilitas sistem pembayaran, dan turut menjaga stabilitas sistem keuangan, dalam rangka mendukung pertumbuhan ekonomi yang berkelanjutan.',
+          'UU No. 4 Tahun 2026 mengganti Pasal 7 dan menambahkan ayat (2): dalam mencapai tujuannya, BI melaksanakan kebijakan dan bauran kebijakan yang dapat menciptakan lingkungan ekonomi yang kondusif bagi pertumbuhan sektor riil dan penciptaan lapangan kerja.',
         ],
         poin: [
           'Stabilitas nilai rupiah punya dua sisi: stabil terhadap barang dan jasa (inflasi rendah dan stabil) dan stabil terhadap mata uang negara lain (nilai tukar).',
@@ -57,6 +58,16 @@ const MATERI_BI: Bab[] = [
           'Menetapkan dan melaksanakan kebijakan moneter.',
           'Mengatur dan menjaga kelancaran sistem pembayaran.',
           'Mengatur dan mengawasi bank. Tugas ini beralih ke OJK sejak 31 Desember 2013 sesuai UU No. 21 Tahun 2011. BI kini fokus pada kebijakan makroprudensial.',
+        ],
+      },
+      {
+        judul: 'Perubahan UU P2SK lewat UU No. 4 Tahun 2026',
+        poin: [
+          'UU No. 4 Tahun 2026 ditetapkan dan berlaku 17 Juni 2026, antara lain sebagai tindak lanjut putusan Mahkamah Konstitusi. DPR menyetujuinya dalam Rapat Paripurna 4 Juni 2026.',
+          'Pasal 35E baru: anggota Dewan Gubernur serta pejabat dan pegawai BI mendapat pelindungan hukum bila bertindak dengan iktikad baik.',
+          'Pasal 48 diubah: anggota Dewan Gubernur tidak dapat diberhentikan dalam masa jabatannya kecuali karena alasan yang disebut limitatif (antara lain mengundurkan diri, terbukti melakukan tindak pidana kejahatan, pailit, atau berhalangan tetap), dan pemberhentiannya ditetapkan dengan Keputusan Presiden.',
+          'Pasal 57A baru: BI menjalankan program edukasi serta pemberdayaan masyarakat dan lingkungan secara inklusif.',
+          'Pasal 9A baru: DPR dapat mengevaluasi kinerja BI, OJK, dan LPS berdasarkan laporan kinerja kelembagaan, dengan rekomendasi yang bersifat mengikat.',
         ],
       },
       {
@@ -84,6 +95,15 @@ const MATERI_BI: Bab[] = [
         ],
       },
       {
+        judul: 'Kerja sama internasional: Laporan PEKKI 2026',
+        poin: [
+          'Pada 7 Desember 2026 BI meluncurkan Laporan Perkembangan Ekonomi Keuangan dan Kerja Sama Internasional (PEKKI) 2026 bertema "Mewaspadai Risiko Global, Memperkuat Resiliensi Nasional".',
+          'Pesan utamanya: kerja sama internasional menjadi instrumen strategis untuk memperkuat ketahanan sektor eksternal.',
+          'Local Currency Transaction (LCT) mencakup tujuh negara mitra: Malaysia, Thailand, Jepang, Tiongkok, Korea Selatan, Uni Emirat Arab, dan Singapura.',
+          'Jaring pengaman keuangan internasional diperkuat, antara lain perpanjangan Bilateral Currency Swap Arrangement (BCSA) dengan Bank of Korea.',
+        ],
+      },
+      {
         judul: 'Akuntabilitas dan tata kelola',
         isi: [
           'Pasal 58: BI menyampaikan evaluasi kebijakan moneter dan rencana kebijakan tahun berikutnya secara tertulis kepada Presiden dan DPR, serta kepada masyarakat melalui media massa.',
@@ -94,21 +114,25 @@ const MATERI_BI: Bab[] = [
     ingat: [
       'BI = lembaga negara independen (Pasal 4 UU 23/1999).',
       'Tujuan pasca UU P2SK: stabilitas nilai rupiah + stabilitas sistem pembayaran + turut menjaga stabilitas sistem keuangan.',
+      'Perubahan terakhir UU BI: UU 4/2026 (17 Juni 2026), menambah arah kebijakan yang kondusif bagi sektor riil dan lapangan kerja.',
       'Pengawasan bank pindah ke OJK pada 31 Desember 2013.',
       'Dewan Gubernur: 1 Gubernur, 1 DGS, 4–7 Deputi Gubernur.',
       'Prinsip tata kelola: IKKAT.',
       'Gubernur BI sejak 2 September 2026: Destry Damayanti (Keppres 92/P/2026).',
       'Pelindungan konsumen BI: PBI 6/2026, mencabut PBI 3/2023.',
       'PTBI 2026 (27 November 2026): "Sinergi Menuju Indonesia yang Lebih Kuat dan Berdaya Tahan".',
+      'PEKKI = Perkembangan Ekonomi Keuangan dan Kerja Sama Internasional; LCT dengan 7 negara mitra.',
     ],
     video: [yt('BI Menjawab: Kupas Tuntas Peran Bank Sentral di Indonesia', '_HSH5ilP97o', 'YouTube'), yt('Bank Indonesia: Independensi dan Kepercayaan', 'T3GCWczs42E', 'YouTube'), BI_CHANNEL],
     sumber: [
       UU_BI,
       UU_BI_BPK,
       BI_GOVERNANCE,
+      { nama: 'JDIH BPK: UU No. 4 Tahun 2026 tentang Perubahan atas UU P2SK', url: 'https://peraturan.bpk.go.id/Details/350166/uu-no-4-tahun-2026' },
       { nama: 'Bank Indonesia: Pelantikan Anggota Dewan Gubernur (2 September 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2817826.aspx' },
       { nama: 'Bank Indonesia: PBI No. 6 Tahun 2026 tentang Pelindungan Konsumen BI', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_062026.aspx' },
       { nama: 'Bank Indonesia: Pertemuan Tahunan Bank Indonesia 2026', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825726.aspx' },
+      { nama: 'Bank Indonesia: Peluncuran Laporan PEKKI 2026 (7 Desember 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826626.aspx' },
       { nama: 'Bank Indonesia: BI dan Pemerintah Perkuat Kerja Sama (14 November 2026)', url: 'https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825026.aspx' },
       { nama: 'OJK: OJK dan BI Perkuat Layanan Penyelesaian Sengketa Konsumen', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BI-Perkuat-Layanan-Penyelesaian-Sengketa-Konsumen-Sektor-Keuangan.aspx' },
     ],
@@ -182,6 +206,12 @@ const MATERI_BI: Bab[] = [
           'PBI No. 8 Tahun 2026 (berlaku 30 September 2026) adalah perubahan ketiga atas PBI No. 7 Tahun 2023, menyesuaikan PP No. 21 Tahun 2026 yang mengubah PP No. 36 Tahun 2023 tentang DHE SDA. BI dapat mempertimbangkan hasil koordinasi dengan kementerian/lembaga dalam menetapkan bank pelaksana, dan dasar pengawasan BI atas eksportir SDA kriteria tertentu diperkuat.',
         ],
       },
+      {
+        judul: 'Transaksi pasar valuta asing',
+        isi: [
+          'PADG No. 11 Tahun 2026 (perubahan kedua PADG No. 11 Tahun 2024 tentang Transaksi Pasar Valuta Asing, berlaku 2 Juni 2026) menetapkan threshold transaksi tunai beli valas terhadap rupiah sebesar USD25.000 atau ekuivalennya per bulan per nasabah. Pembelian di atas threshold wajib memiliki underlying transaksi.',
+        ],
+      },
     ],
     ingat: [
       'ITF sejak 2005, lalu Flexible ITF pasca krisis 2008/2009.',
@@ -199,6 +229,7 @@ const MATERI_BI: Bab[] = [
       { nama: 'JDIH Kemenkeu: PMK No. 31 Tahun 2024 tentang Sasaran Inflasi 2025–2027', url: 'https://jdih.kemenkeu.go.id/dok/pmk-31-tahun-2024/summary' },
       { nama: 'Bank Indonesia: PBI No. 5 Tahun 2026 tentang Devisa Hasil Ekspor dan Devisa Pembayaran Impor', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_052026.aspx' },
       { nama: 'Bank Indonesia: PBI No. 8 Tahun 2026 (perubahan ketiga PBI DHE DPI)', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_082026.aspx' },
+      { nama: 'Bank Indonesia: PADG No. 11 Tahun 2026 tentang Transaksi Pasar Valuta Asing', url: 'https://www.bi.go.id/id/publikasi/peraturan/Pages/PADG_112026.aspx' },
       {
         nama: 'BI Institute: Mekanisme Transmisi Kebijakan Moneter di Indonesia',
         url: 'https://www.bi.go.id/id/bi-institute/policy-mix/core/Documents/Mekanisme_transmisi_kebijakan_moneter_di_Indonesia.pdf',
@@ -304,7 +335,7 @@ const MATERI_BI: Bab[] = [
           'QRIS (Quick Response Code Indonesian Standard) adalah standar QR nasional agar pembayaran lintas penyelenggara bisa memakai satu kode.',
           'Diluncurkan 17 Agustus 2019 dan berlaku wajib secara nasional mulai 1 Januari 2020.',
           'MDR untuk usaha mikro (UMI): 0% untuk transaksi sampai Rp500.000 dan 0,3% untuk di atasnya.',
-          'QRIS antarnegara sudah tersambung dengan Thailand (sejak Agustus 2022), Malaysia (Mei 2023), Singapura (November 2023), Jepang (Agustus 2025), dan Korea Selatan (diresmikan 1 April 2026 bersama Bank of Korea), dengan mengutamakan mata uang lokal.',
+          'QRIS antarnegara sudah tersambung dengan Thailand (sejak Agustus 2022), Malaysia (Mei 2023), Singapura (November 2023), Jepang (Agustus 2025), dan Korea Selatan (diresmikan 1 April 2026 bersama Bank of Korea), serta Tiongkok (2026), dengan mengutamakan mata uang lokal.',
           'QRIS TUNTAS: layanan Tarik tunai, Transfer, dan Setor tunai dengan memindai QRIS.',
         ],
       },
@@ -337,7 +368,7 @@ const MATERI_BI: Bab[] = [
       'BI-FAST: Desember 2021, 24/7, maks Rp2.500 ke nasabah.',
       'QRIS: diluncurkan 17 Agustus 2019; MDR UMI 0% sampai Rp500 ribu.',
       'BSPI 2030: Infrastruktur, Industri, Inovasi, Internasional, Rupiah Digital.',
-      'QRIS antarnegara: Thailand, Malaysia, Singapura, Jepang, Korea Selatan (2026).',
+      'QRIS antarnegara: Thailand, Malaysia, Singapura, Jepang, Korea Selatan dan Tiongkok (2026).',
       'PBI PISP (PBI 10/2025): kerangka TIKMI, berlaku 31 Maret 2026.',
       'PBI Data SP (PBI 10/2026): berlaku 29 Oktober 2026. Jangan tertukar dengan PBI 10/2025.',
     ],
@@ -428,12 +459,14 @@ const MATERI_BI: Bab[] = [
           'POJK No. 6 Tahun 2026 (24 Juni 2026) mengatur perilaku penyampai informasi sektor jasa keuangan atau financial influencer. Kegiatannya dibagi tiga: edukasi keuangan, pemasaran (wajib bekerja sama dengan pelaku usaha jasa keuangan), dan rekomendasi produk (bisa memerlukan izin, misalnya izin penasihat investasi).',
           'Roadmap Pengembangan dan Penguatan Kegiatan Usaha dan Ekosistem Bulion 2026–2031 diluncurkan OJK pada 6 Maret 2026, berdasarkan UU P2SK dan POJK No. 17 Tahun 2024 tentang Penyelenggaraan Kegiatan Usaha Bulion.',
           'POJK No. 18 Tahun 2026 tentang perhitungan solvabilitas perusahaan asuransi dan reasuransi (diumumkan 21 November 2026) membuat kerangka solvabilitas lebih sensitif risiko dan selaras dengan PSAK 117. Penerapannya mulai laporan keuangan triwulan I 2027.',
+          'POJK No. 20 Tahun 2026 (Desember 2026) adalah perubahan kedua POJK No. 49 Tahun 2024 tentang pengawasan dan penetapan status pengawasan PVML (Lembaga Pembiayaan, Perusahaan Modal Ventura, Lembaga Keuangan Mikro, dan Lembaga Jasa Keuangan Lainnya), untuk mempercepat penanganan PVML bermasalah.',
+          'POJK No. 28 Tahun 2026 (31 Desember 2026) mengubah POJK No. 51/POJK.03/2017 tentang Penerapan Keuangan Berkelanjutan, menambah metrik emisi gas rumah kaca dan menyelaraskan pelaporan dengan standar keberlanjutan berbasis IFRS S1 dan S2 secara bertahap mulai 2027.',
         ],
       },
       {
         judul: 'Lembaga Penjamin Simpanan (LPS)',
         poin: [
-          'Dasar hukumnya UU No. 24 Tahun 2004, terakhir diubah dengan UU No. 4 Tahun 2023 (P2SK).',
+          'Dasar hukumnya UU No. 24 Tahun 2004, yang diubah dengan UU No. 4 Tahun 2023 (P2SK) dan terakhir UU No. 4 Tahun 2026. UU 4/2026 menegaskan LPS sebagai lembaga negara yang independen, transparan, dan akuntabel, serta bertanggung jawab kepada Presiden.',
           'Fungsinya menjamin simpanan nasabah bank dan turut aktif menjaga stabilitas sistem perbankan sesuai kewenangannya.',
           'Nilai simpanan yang dijamin paling tinggi Rp2 miliar per nasabah per bank, berlaku sejak 13 Oktober 2008.',
           'Syarat 3T: Tercatat dalam pembukuan bank; Tingkat bunga tidak melebihi tingkat bunga penjaminan LPS; Tidak merugikan bank (misalnya tidak punya kredit macet atau terlibat fraud).',
@@ -465,9 +498,12 @@ const MATERI_BI: Bab[] = [
       { nama: 'OJK: Tugas dan Fungsi', url: 'https://ojk.go.id/id/tentang-ojk/pages/tugas-dan-fungsi.aspx' },
       { nama: 'LPS: Simpanan yang Dijamin', url: 'https://lps.go.id/simpanan-yang-dijamin/' },
       { nama: 'LPS: FAQ', url: 'https://lps.go.id/faq/' },
+      { nama: 'JDIH BPK: UU No. 4 Tahun 2026', url: 'https://peraturan.bpk.go.id/Details/350166/uu-no-4-tahun-2026' },
       { nama: 'LPS: Penjaminan Polis Asuransi', url: 'https://lps.go.id/fungsi-utama/penjaminan-polis-asuransi/' },
       { nama: 'OJK: POJK No. 6 Tahun 2026 tentang Financial Influencer', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-6-Tahun-2026-Perilaku-Penyampai-Informasi-Sektor-Jasa-Keuangan-Financial-Influencer.aspx' },
       { nama: 'OJK: Roadmap Bulion 2026–2031', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Luncurkan-Roadmap-Bulion-2026-2031.aspx' },
+      { nama: 'OJK: POJK No. 20 Tahun 2026 (pengawasan PVML)', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Perkuat-Pengawasan-dan-Penyehatan-Industri-PVML-Melalui-POJK-Nomor-20-Tahun-2026.aspx' },
+      { nama: 'OJK: POJK No. 28 Tahun 2026 (keuangan berkelanjutan)', url: 'https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Perkuat-Penerapan-Keuangan-Berkelanjutan-di-Sektor-Jasa-Keuangan-Melalui-POJK-dan-PADK-Nomor-28-Tahun-2026.aspx' },
       { nama: 'OJK: POJK No. 18 Tahun 2026 (solvabilitas asuransi)', url: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-POJK-18-Tahun-2026.aspx' },
       {
         nama: 'Kemenkeu (BKF): Sosialisasi UU PPKSK',
